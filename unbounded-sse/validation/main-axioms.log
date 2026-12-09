@@ -1,0 +1,6 @@
+'UnboundedSSE.flagGraph_isStrictSSE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.flagGraph_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.flagGraph_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.graph64_isStrictSSE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.strictSSE_unbounded_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.graph64_sharp_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]

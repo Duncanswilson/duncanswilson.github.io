@@ -1,0 +1,1 @@
+Lean/Lake4.33 isolated test passed for roots=[A,Vendor], globs=[A,Vendor.+], A importing Vendor.Foo with no Vendor.lean. No network or Mathlib used in this config test. The complete actual project was checked from source with the pinned compiler and cached pinned Mathlib.

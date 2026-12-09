@@ -1,0 +1,5 @@
+Source audit: 63 Lean modules.
+No sorry/admit/native_decide calls or custom axiom/constant declarations found.
+Total Lean source lines: 11020.
+Vendor path spelling and local import spelling agree exactly.
+Vendor/LICENSE is present.
