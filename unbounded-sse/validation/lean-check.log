@@ -1,0 +1,492 @@
+Lean validation: 63 local modules, sequential, full rebuild
+Lean (version 4.33.0, arm64-apple-darwin24.6.0, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)
+[01/63] CHECK Consequences
+'UnboundedSSE.Consequences.flagOrder_le_pow_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Consequences.pow_square_le_flagOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Consequences.sqrt_log_flagOrder_le_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Consequences.diameter_sqrt_log_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Consequences.unbounded_diameters_of_family' depends on axioms: [propext, Quot.sound]
+[01/63] PASS Consequences
+[02/63] CHECK Geometry.Flags
+[02/63] PASS Geometry.Flags
+[03/63] CHECK Geometry.CoordinateFlags
+[03/63] PASS Geometry.CoordinateFlags
+[04/63] CHECK Geometry.PermutationInversions
+'UnboundedSSE.Geometry.PermutationInversions.sum_half_deficit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedSSE.Geometry.PermutationInversions.inversions_eq_pairInversions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[04/63] PASS Geometry.PermutationInversions
+[05/63] CHECK Geometry.PermutationSteps
+'UnboundedSSE.Geometry.PermutationInversions.inversions_adjacent_swap_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[05/63] PASS Geometry.PermutationSteps
+[06/63] CHECK Geometry.Separation
+'UnboundedSSE.Geometry.Separation.first_column_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Geometry.Separation.card_badColumn_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+[06/63] PASS Geometry.Separation
+[07/63] CHECK Geometry.Exposure
+'UnboundedSSE.Geometry.Separation.card_pi_event_scaled_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Geometry.Separation.card_exists_le_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+[07/63] PASS Geometry.Exposure
+[08/63] CHECK Geometry.Walks
+[08/63] PASS Geometry.Walks
+[09/63] CHECK Geometry.GF64
+[09/63] PASS Geometry.GF64
+[10/63] CHECK Geometry
+[10/63] PASS Geometry
+[11/63] CHECK Geometry.Intersection
+'UnboundedSSE.Geometry.short_odd_even_walk_intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+[11/63] PASS Geometry.Intersection
+[12/63] CHECK Geometry.WitnessCount
+[12/63] PASS Geometry.WitnessCount
+[13/63] CHECK Geometry.WitnessOrbit
+[13/63] PASS Geometry.WitnessOrbit
+[14/63] CHECK Geometry.CoordinateSupportLemmas
+[14/63] PASS Geometry.CoordinateSupportLemmas
+[15/63] CHECK Geometry.WitnessUniformity
+[15/63] PASS Geometry.WitnessUniformity
+[16/63] CHECK Geometry.Witnesses
+'UnboundedSSE.Geometry.odd_neighbor_unique_of_short_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Geometry.exists_other_odd_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+[16/63] PASS Geometry.Witnesses
+[17/63] CHECK Geometry.ColumnExposure
+[17/63] PASS Geometry.ColumnExposure
+[18/63] CHECK Geometry.RankProfile
+'UnboundedSSE.Geometry.pivotIndex_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Geometry.first_intersection_forces_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+[18/63] PASS Geometry.RankProfile
+[19/63] CHECK Geometry.PivotSum
+'UnboundedSSE.Geometry.pivot_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+[19/63] PASS Geometry.PivotSum
+[20/63] CHECK Geometry.SelectedColumns
+[20/63] PASS Geometry.SelectedColumns
+[21/63] CHECK Geometry.SeparationSummation
+'UnboundedSSE.Geometry.Separation.separation_card_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[21/63] PASS Geometry.SeparationSummation
+[22/63] CHECK Geometry.WitnessCoordinates
+'UnboundedSSE.Geometry.witnessFlag_upperBasis_eq_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Geometry.basisPrefix_upperBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+[22/63] PASS Geometry.WitnessCoordinates
+[23/63] CHECK Geometry.SeparationBound
+[23/63] PASS Geometry.SeparationBound
+[24/63] CHECK Geometry.WitnessFlagsOrbit
+[24/63] PASS Geometry.WitnessFlagsOrbit
+[25/63] CHECK Geometry.WitnessFlagsUniformity
+[25/63] PASS Geometry.WitnessFlagsUniformity
+[26/63] CHECK Quantitative
+'UnboundedSSE.Quantitative.savings_lt_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Quantitative.strict_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Quantitative.weighted_endpoint_savings_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+[26/63] PASS Quantitative
+[27/63] CHECK Geometry.EndpointAlgebra
+[27/63] PASS Geometry.EndpointAlgebra
+[28/63] CHECK StrictSwap
+'UnboundedSSE.distance_sum_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.strictSSE_of_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.strictSSE_of_geometric_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+[28/63] PASS StrictSwap
+[29/63] CHECK SwapPaths
+'UnboundedSSE.improved_exists_original_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.one_add_dist_new_neighbor_le_of_improved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.savings_le_distance_deficit_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+[29/63] PASS SwapPaths
+[30/63] CHECK FiniteLayers
+'UnboundedSSE.sum_truncated_sub_eq_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.savings_le_weighted_sphere_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+[30/63] PASS FiniteLayers
+[31/63] CHECK PrivateWitness
+'UnboundedSSE.private_recovered_exists_original_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.loss_bound_of_witness_exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+[31/63] PASS PrivateWitness
+[32/63] CHECK Geometry.PrivateDestinations
+'UnboundedSSE.Geometry.basis_witness_privateDestination' depends on axioms: [propext, Classical.choice, Quot.sound]
+[32/63] PASS Geometry.PrivateDestinations
+[33/63] CHECK Geometry.SwapGeometry
+'UnboundedSSE.Geometry.private_recovered_mem_reach_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+[33/63] PASS Geometry.SwapGeometry
+[34/63] CHECK Geometry.HalfFlagTransport
+'UnboundedSSE.Geometry.incidence_reach_map_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Geometry.card_image_inter_shortOddReach' depends on axioms: [propext, Classical.choice, Quot.sound]
+[34/63] PASS Geometry.HalfFlagTransport
+[35/63] CHECK Geometry.WitnessSeparation
+'UnboundedSSE.Geometry.Separation.witness_family_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Geometry.Separation.sampled_subspace_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedSSE.Geometry.Separation.matrix_short_reach_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[35/63] PASS Geometry.WitnessSeparation
+[36/63] CHECK Vendor.DegreeDiameter.CommonBasis
+Vendor/DegreeDiameter/CommonBasis.lean:59:8: warning: `Set.toFinset_setOf` has been deprecated: Use `Set.toFinset_ofPred` instead
+Vendor/DegreeDiameter/CommonBasis.lean:94:6: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Vendor/DegreeDiameter/CommonBasis.lean:121:6: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+[36/63] PASS Vendor.DegreeDiameter.CommonBasis
+[37/63] CHECK Geometry.Completion
+[37/63] PASS Geometry.Completion
+[38/63] CHECK Geometry.PermutationPrefixes
+[38/63] PASS Geometry.PermutationPrefixes
+[39/63] CHECK Geometry.SchubertCover
+'UnboundedSSE.Geometry.SchubertCover.exists_unitriangular_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[39/63] PASS Geometry.SchubertCover
+[40/63] CHECK Geometry.SchubertCells
+'UnboundedSSE.Geometry.SchubertCells.card_cellFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+[40/63] PASS Geometry.SchubertCells
+[41/63] CHECK Vendor.DegreeDiameter.FlagEnumeration
+Vendor/DegreeDiameter/FlagEnumeration.lean:83:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Vendor/DegreeDiameter/FlagEnumeration.lean:140:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Vendor/DegreeDiameter/FlagEnumeration.lean:141:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Vendor/DegreeDiameter/FlagEnumeration.lean:142:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Vendor/DegreeDiameter/FlagEnumeration.lean:143:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Vendor/DegreeDiameter/FlagEnumeration.lean:145:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Vendor/DegreeDiameter/FlagEnumeration.lean:214:16: warning: `Set.toFinset_setOf` has been deprecated: Use `Set.toFinset_ofPred` instead
+Vendor/DegreeDiameter/FlagEnumeration.lean:327:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Vendor/DegreeDiameter/FlagEnumeration.lean:328:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Vendor/DegreeDiameter/FlagEnumeration.lean:329:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+[41/63] PASS Vendor.DegreeDiameter.FlagEnumeration
+[42/63] CHECK Vendor.DegreeDiameter.FlagSpace
+[42/63] PASS Vendor.DegreeDiameter.FlagSpace
+[43/63] CHECK Vendor.DegreeDiameter.OddEvenRoute
+[43/63] PASS Vendor.DegreeDiameter.OddEvenRoute
+[44/63] CHECK Vendor.DegreeDiameter.Lemma21
+[44/63] PASS Vendor.DegreeDiameter.Lemma21
+[45/63] CHECK Geometry.Routing
+'UnboundedSSE.Geometry.foldedGraph_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Geometry.foldedGraph_diam_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Geometry.incidence_even_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+[45/63] PASS Geometry.Routing
+[46/63] CHECK Geometry.AdaptedBasis
+'UnboundedSSE.Geometry.compatible_exists_adapted_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+[46/63] PASS Geometry.AdaptedBasis
+[47/63] CHECK Geometry.Gallery
+'UnboundedSSE.Geometry.incidence_walk_gallery' depends on axioms: [propext, Classical.choice, Quot.sound]
+[47/63] PASS Geometry.Gallery
+[48/63] CHECK Geometry.CellPosition
+'UnboundedSSE.Geometry.SchubertCells.prefix_eq_of_cell_rank_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedSSE.Geometry.SchubertCells.inversions_le_of_gallery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[48/63] PASS Geometry.CellPosition
+[49/63] CHECK Geometry.FlagTransport
+'UnboundedSSE.Geometry.card_gallery_eq_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+[49/63] PASS Geometry.FlagTransport
+[50/63] CHECK Geometry.WalkPadding
+'UnboundedSSE.Geometry.even_incidence_walk_pad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Geometry.folded_sphere_subset_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+[50/63] PASS Geometry.WalkPadding
+[51/63] CHECK Geometry.WitnessReachability
+'UnboundedSSE.Geometry.witness_reachable_from_prescribed_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+[51/63] PASS Geometry.WitnessReachability
+[52/63] CHECK Vendor.DegreeDiameter.HalvedFlags
+Vendor/DegreeDiameter/HalvedFlags.lean:38:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+[52/63] PASS Vendor.DegreeDiameter.HalvedFlags
+[53/63] CHECK Vendor.DegreeDiameter.CompletionCount
+Vendor/DegreeDiameter/CompletionCount.lean:42:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Vendor/DegreeDiameter/CompletionCount.lean:178:2: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Vendor/DegreeDiameter/CompletionCount.lean:196:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Vendor/DegreeDiameter/CompletionCount.lean:256:0: warning: automatically included section variable(s) unused in theorem `DegreeDiameter.ofComplete_space_eq_of_mod`:
+  [FiniteDimensional K V]
+  [Finite K]
+  [Finite V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional K V] [Finite K] [Finite V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Vendor/DegreeDiameter/CompletionCount.lean:265:0: warning: automatically included section variable(s) unused in theorem `DegreeDiameter.partialFlag_space_eq_bot_of_mod_ne`:
+  [FiniteDimensional K V]
+  [Finite K]
+  [Finite V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional K V] [Finite K] [Finite V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Vendor/DegreeDiameter/CompletionCount.lean:285:0: warning: automatically included section variable(s) unused in theorem `DegreeDiameter.finrank_eq_of_partialFlag`:
+  [FiniteDimensional K V]
+  [Finite K]
+  [Finite V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional K V] [Finite K] [Finite V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Vendor/DegreeDiameter/CompletionCount.lean:313:0: warning: automatically included section variable(s) unused in theorem `DegreeDiameter.completeFlagOfRankedSpaces_apply`:
+  [FiniteDimensional K V]
+  [Finite K]
+  [Finite V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional K V] [Finite K] [Finite V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Vendor/DegreeDiameter/CompletionCount.lean:337:0: warning: automatically included section variable(s) unused in theorem `DegreeDiameter.completeOfEvenCompatibility_even`:
+  [FiniteDimensional K V]
+  [Finite K]
+  [Finite V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional K V] [Finite K] [Finite V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Vendor/DegreeDiameter/CompletionCount.lean:343:0: warning: automatically included section variable(s) unused in theorem `DegreeDiameter.completeOfEvenCompatibility_odd`:
+  [FiniteDimensional K V]
+  [Finite K]
+  [Finite V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional K V] [Finite K] [Finite V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Vendor/DegreeDiameter/CompletionCount.lean:443:0: warning: automatically included section variable(s) unused in theorem `DegreeDiameter.evenCompletedSpace_of_even`:
+  [FiniteDimensional K V]
+  [Finite K]
+  [Finite V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional K V] [Finite K] [Finite V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Vendor/DegreeDiameter/CompletionCount.lean:450:0: warning: automatically included section variable(s) unused in theorem `DegreeDiameter.evenCompletedSpace_oddMiddle`:
+  [FiniteDimensional K V]
+  [Finite K]
+  [Finite V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional K V] [Finite K] [Finite V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Vendor/DegreeDiameter/CompletionCount.lean:469:0: warning: automatically included section variable(s) unused in theorem `DegreeDiameter.evenCompletedSpace_last`:
+  [FiniteDimensional K V]
+  [Finite K]
+  [Finite V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional K V] [Finite K] [Finite V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Vendor/DegreeDiameter/CompletionCount.lean:507:38: warning: This simp argument is unused:
+  hiNext
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [evenCompletedSpace, hi, hlast]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Vendor/DegreeDiameter/CompletionCount.lean:581:2: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Vendor/DegreeDiameter/CompletionCount.lean:635:0: warning: automatically included section variable(s) unused in theorem `DegreeDiameter.completeOfOddCompatibility_even`:
+  [FiniteDimensional K V]
+  [Finite K]
+  [Finite V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional K V] [Finite K] [Finite V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Vendor/DegreeDiameter/CompletionCount.lean:641:0: warning: automatically included section variable(s) unused in theorem `DegreeDiameter.completeOfOddCompatibility_odd`:
+  [FiniteDimensional K V]
+  [Finite K]
+  [Finite V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional K V] [Finite K] [Finite V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Vendor/DegreeDiameter/CompletionCount.lean:740:0: warning: automatically included section variable(s) unused in theorem `DegreeDiameter.oddCompletedSpace_of_odd`:
+  [FiniteDimensional K V]
+  [Finite K]
+  [Finite V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional K V] [Finite K] [Finite V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Vendor/DegreeDiameter/CompletionCount.lean:747:0: warning: automatically included section variable(s) unused in theorem `DegreeDiameter.oddCompletedSpace_evenMiddle`:
+  [FiniteDimensional K V]
+  [Finite K]
+  [Finite V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional K V] [Finite K] [Finite V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Vendor/DegreeDiameter/CompletionCount.lean:765:0: warning: automatically included section variable(s) unused in theorem `DegreeDiameter.oddCompletedSpace_zero`:
+  [FiniteDimensional K V]
+  [Finite K]
+  [Finite V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional K V] [Finite K] [Finite V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Vendor/DegreeDiameter/CompletionCount.lean:878:2: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Vendor/DegreeDiameter/CompletionCount.lean:938:0: warning: automatically included section variable(s) unused in theorem `DegreeDiameter.encodeNeighbor_injective`:
+  [FiniteDimensional K V]
+  [Finite K]
+  [Finite V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional K V] [Finite K] [Finite V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Vendor/DegreeDiameter/CompletionCount.lean:956:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+[53/63] PASS Vendor.DegreeDiameter.CompletionCount
+[54/63] CHECK Vendor.DegreeDiameter.ExactOrder
+[54/63] PASS Vendor.DegreeDiameter.ExactOrder
+[55/63] CHECK Geometry.GraphOrder
+'UnboundedSSE.Geometry.natCard_evenFlag_eq_flagOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Geometry.natCard_graph64_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Geometry.actual_order_diameter_sqrt_log_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+[55/63] PASS Geometry.GraphOrder
+[56/63] CHECK Geometry.EquilibriumCriterion
+'UnboundedSSE.Geometry.strict_foldedGraph_of_witness_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+[56/63] PASS Geometry.EquilibriumCriterion
+[57/63] CHECK Geometry.Construction
+'UnboundedSSE.Geometry.card_edgeWitnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Geometry.edgeWitnesses_private' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Geometry.edgeWitnesses_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+[57/63] PASS Geometry.Construction
+[58/63] CHECK Geometry.GraphDegree
+'UnboundedSSE.Geometry.natCard_compatible_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Geometry.foldedGraph_degree_eq_or' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Geometry.foldedGraph_exists_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+[58/63] PASS Geometry.GraphDegree
+[59/63] CHECK Geometry.CompletionFibers
+'UnboundedSSE.Geometry.natCard_evenCompletionFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Geometry.natCard_oddCompletionFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Geometry.natCard_evenCompletions_of_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Geometry.natCard_oddCompletions_of_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+[59/63] PASS Geometry.CompletionFibers
+[60/63] CHECK Geometry.EndpointCount
+'UnboundedSSE.Geometry.EndpointCount.cell_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Geometry.EndpointCount.card_flags_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Geometry.EndpointCount.card_gallery_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Geometry.EndpointCount.card_endpointCompletions_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedSSE.Geometry.EndpointCount.card_exactEvenEndpoints_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[60/63] PASS Geometry.EndpointCount
+[61/63] CHECK Geometry.SharpAsymptotic
+'UnboundedSSE.Geometry.tendsto_log_natCard_evenFlag_div_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.Geometry.tendsto_two_k_div_sqrt_logb_graph64' depends on axioms: [propext, Classical.choice, Quot.sound]
+[61/63] PASS Geometry.SharpAsymptotic
+[62/63] CHECK Main
+'UnboundedSSE.flagGraph_isStrictSSE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.flagGraph_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.flagGraph_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.graph64_isStrictSSE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.strictSSE_unbounded_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.graph64_sharp_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+[62/63] PASS Main
+[63/63] CHECK UnboundedSSE
+'UnboundedSSE.flagGraph_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.strictSSE_unbounded_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedSSE.graph64_sharp_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+[63/63] PASS UnboundedSSE
+PASS: all 63 modules validated; 63 compiled, 0 cached; 218.8s.
+Validation log: /Users/duncanwilson/Documents/Codex/2026-12-08/new-chat/unbounded-sse/lean/.local-build/latest.log
